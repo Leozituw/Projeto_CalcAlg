@@ -1,0 +1,28 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Font","order":5,"path":"folders/Font.yy",},
+    {"name":"Object","order":1,"path":"folders/Object.yy",},
+    {"name":"Batalha","order":4,"path":"folders/Object/Batalha.yy",},
+    {"name":"Mapa","order":5,"path":"folders/Object/Mapa.yy",},
+    {"name":"Sistemas","order":6,"path":"folders/Object/Sistemas.yy",},
+    {"name":"Room","order":2,"path":"folders/Room.yy",},
+    {"name":"Scripts","order":4,"path":"folders/Scripts.yy",},
+    {"name":"Batalha","order":4,"path":"folders/Sprite/Batalha.yy",},
+    {"name":"Mapa","order":3,"path":"folders/Sprite/Mapa.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"obj_batalha","order":1,"path":"objects/obj_batalha/obj_batalha.yy",},
+    {"name":"obj_enemy","order":1,"path":"objects/obj_enemy/obj_enemy.yy",},
+    {"name":"obj_inimigo","order":1,"path":"objects/obj_inimigo/obj_inimigo.yy",},
+    {"name":"obj_player","order":2,"path":"objects/obj_player/obj_player.yy",},
+    {"name":"obj_wall","order":3,"path":"objects/obj_wall/obj_wall.yy",},
+    {"name":"rm_battle","order":1,"path":"rooms/rm_battle/rm_battle.yy",},
+    {"name":"scr_selecionar_questao","order":1,"path":"scripts/scr_selecionar_questao/scr_selecionar_questao.yy",},
+    {"name":"scr_ui","order":2,"path":"scripts/scr_ui/scr_ui.yy",},
+    {"name":"spr_ataque","order":3,"path":"sprites/spr_ataque/spr_ataque.yy",},
+    {"name":"spr_fundo_batalha","order":2,"path":"sprites/spr_fundo_batalha/spr_fundo_batalha.yy",},
+    {"name":"spr_inimigo_batalha","order":1,"path":"sprites/spr_inimigo_batalha/spr_inimigo_batalha.yy",},
+    {"name":"spr_player","order":1,"path":"sprites/spr_player/spr_player.yy",},
+    {"name":"spr_wall","order":2,"path":"sprites/spr_wall/spr_wall.yy",},
+  ],
+}
