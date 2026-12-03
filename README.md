@@ -41,6 +41,12 @@ Não é necessário instalar o GameMaker para jogar.
 
 **Controles:** W, A, S e D para movimentação.
 
+## 👥 Integrantes
+
+- Leonardo Mendes de Morais
+- Rodrigo Gabriel
+- Juan Pablo Paiva Freire
+
 ---
 
 Projeto acadêmico voltado ao aprendizado de Cálculo por meio da gamificação.
